@@ -6,24 +6,24 @@ Joined Github **14** years ago.
 
 | All Time | Last Year | Top languages (last year) |
 |----------|-----------|---------------------------|
-| 📦 **430** public repos | 🔥 **3,727** commits | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%2065%25) |
-| 🔥 **17,412** commits | 📝 **40** issues | ![Kotlin](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23A97BFF&message=Kotlin%2012%25) |
-| 📋 **783** issues | 🔀 **318** PRs | ![Go](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2300ADD8&message=Go%209%25) |
-| 🔀 **1,171** PRs | ![+895,266](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B895%2C266) lines added | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%208%25) |
-| ⭐ **6,260** stars | ![-169,530](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-169%2C530) lines removed | ![Vue](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2341b883&message=Vue%206%25) |
+| 📦 **431** public repos | 🔥 **3,735** commits | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%2065%25) |
+| 🔥 **17,427** commits | 📝 **40** issues | ![Kotlin](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23A97BFF&message=Kotlin%2011%25) |
+| 📋 **783** issues | 🔀 **322** PRs | ![Go](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2300ADD8&message=Go%209%25) |
+| 🔀 **1,175** PRs | ![+895,081](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B895%2C081) lines added | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%208%25) |
+| ⭐ **6,261** stars | ![-166,616](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-166%2C616) lines removed | ![Vue](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2341b883&message=Vue%206%25) |
 
 ## 🚀 Most Active Projects (Last Year)
 
 - [datacenter-tycoon](https://github.com/championswimmer/datacenter-tycoon) - 538 commits, ![+147,544](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B147%2C544) ![-34,862](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-34%2C862)
-- [TwoFac](https://github.com/championswimmer/TwoFac) - 425 commits, ![+70,178](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B70%2C178) ![-19,696](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-19%2C696)
+- [TwoFac](https://github.com/championswimmer/TwoFac) - 417 commits, ![+69,946](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B69%2C946) ![-16,737](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-16%2C737)
 - [pi-subagent-manager](https://github.com/championswimmer/pi-subagent-manager) - 223 commits, ![+74,555](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B74%2C555) ![-29,814](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-29%2C814)
 - [pi-context-prune](https://github.com/championswimmer/pi-context-prune) - 151 commits, ![+13,579](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B13%2C579) ![-4,352](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-4%2C352)
 - [tephra](https://github.com/championswimmer/tephra) - 148 commits, ![+363,549](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B363%2C549) ![-41,505](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-41%2C505)
 - [env.sync.local](https://github.com/championswimmer/env.sync.local) - 144 commits, ![+57,453](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B57%2C453) ![-10,728](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-10%2C728)
-- [championswimmer.github.io](https://github.com/championswimmer/championswimmer.github.io) - 126 commits, ![+48,740](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B48%2C740) ![-2,177](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-2%2C177)
+- [championswimmer.github.io](https://github.com/championswimmer/championswimmer.github.io) - 128 commits, ![+48,742](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B48%2C742) ![-2,179](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-2%2C179)
 - [pi-context-decisions](https://github.com/championswimmer/pi-context-decisions) - 122 commits, ![+59,099](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B59%2C099) ![-13,995](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-13%2C995)
 - [cityguide-ai-techeurope-hack](https://github.com/championswimmer/cityguide-ai-techeurope-hack) - 107 commits, ![+18,824](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B18%2C824) ![-3,405](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-3%2C405)
-- [sites.arnavg.in](https://github.com/championswimmer/sites.arnavg.in) - 76 commits, ![+41,745](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B41%2C745) ![-8,996](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-8%2C996)
+- [sites.arnavg.in](https://github.com/championswimmer/sites.arnavg.in) - 78 commits, ![+41,790](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B41%2C790) ![-9,039](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-9%2C039)
 
 ## 🤝 Connect with me
 
