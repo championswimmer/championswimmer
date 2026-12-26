@@ -8,9 +8,9 @@ Joined Github **14** years ago.
 |----------|-----------|---------------------------|
 | 📦 **432** public repos | 🔥 **4,088** commits | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%2065%25) |
 | 🔥 **17,811** commits | 📝 **199** issues | ![Kotlin](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23A97BFF&message=Kotlin%2011%25) |
-| 📋 **942** issues | 🔀 **459** PRs | ![Go](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2300ADD8&message=Go%2010%25) |
-| 🔀 **1,313** PRs | ![+1,053,098](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B1%2C053%2C098) lines added | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%208%25) |
-| ⭐ **6,290** stars | ![-203,763](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-203%2C763) lines removed | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%206%25) |
+| 📋 **942** issues | 🔀 **460** PRs | ![Go](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2300ADD8&message=Go%2010%25) |
+| 🔀 **1,314** PRs | ![+1,053,098](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B1%2C053%2C098) lines added | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%208%25) |
+| ⭐ **6,289** stars | ![-203,763](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-203%2C763) lines removed | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%206%25) |
 
 ## 🚀 Most Active Projects (Last Year)
 
