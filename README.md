@@ -7,10 +7,10 @@ Joined Github **14** years ago.
 | All Time | Last Year | Top languages (last year) |
 |----------|-----------|---------------------------|
 | 📦 **433** public repos | 🔥 **4,130** commits | ![TypeScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%233178c6&message=TypeScript%2065%25) |
-| 🔥 **17,853** commits | 📝 **209** issues | ![Kotlin](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23A97BFF&message=Kotlin%2011%25) |
-| 📋 **952** issues | 🔀 **476** PRs | ![Go](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2300ADD8&message=Go%2010%25) |
-| 🔀 **1,330** PRs | ![+1,063,608](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B1%2C063%2C608) lines added | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%208%25) |
-| ⭐ **6,290** stars | ![-217,240](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-217%2C240) lines removed | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%206%25) |
+| 🔥 **17,854** commits | 📝 **208** issues | ![Kotlin](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23A97BFF&message=Kotlin%2011%25) |
+| 📋 **952** issues | 🔀 **477** PRs | ![Go](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%2300ADD8&message=Go%2010%25) |
+| 🔀 **1,331** PRs | ![+1,063,608](https://img.shields.io/static/v1?style=plastic&label=&color=brightgreen&message=%2B1%2C063%2C608) lines added | ![JavaScript](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23f1e05a&message=JavaScript%208%25) |
+| ⭐ **6,293** stars | ![-217,240](https://img.shields.io/static/v1?style=plastic&label=&color=red&message=-217%2C240) lines removed | ![HTML](https://img.shields.io/static/v1?style=flat-square&label=%E2%A0%80&color=555&labelColor=%23e34c26&message=HTML%206%25) |
 
 ## 🚀 Most Active Projects (Last Year)
 
